@@ -1,0 +1,10 @@
+Déposez ici vos fichiers Excel de PV (un par niveau et par semestre), par exemple :
+
+    Niv1_sem2_STMO_page1.xlsx     ->  niveau 1, semestre S2
+    Niv2_sem1_STMO_page1.xlsx     ->  niveau 2, semestre S3
+
+Ces fichiers restent sur VOTRE ordinateur : le fichier .gitignore les empêche
+d'être envoyés sur GitHub. Seul le dossier "donnees" (chiffré) est publié.
+
+Pour mettre à jour le site : double-cliquez sur MISE-A-JOUR-NOTES.bat (Windows)
+ou tapez  python outils/convertir_notes.py  puis envoyez "donnees" sur GitHub.
