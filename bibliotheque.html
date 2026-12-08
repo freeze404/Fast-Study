@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bibliothèque — Fast-Study</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a href="index.html" class="brand">
+      <div data-animate="slideUp" style="width: 65px;height: 65px;border-radius: 50px;background-image: url('./img/Logo.png');background-position: center 0px;background-size: 90px 90px;margin-top: -10px;"></div><span>Fast-Study<span class="sub">École Nationale Supérieure des Sciences Techniques Maritimes et Océaniques</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu">Menu</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="etudiant.html">Espace étudiant</a></li>
+      <li><a href="actualites.html">Actualités</a></li>
+      <li><a href="cours-en-ligne.html">Cours en ligne</a></li>
+      <li><a href="bibliotheque.html" class="current">Bibliothèque</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="section" style="padding-top:48px;">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Ressources pédagogiques</span>
+      <h2>Bibliothèque</h2>
+      <p>Téléchargez des livres et des cours d'ingénierie : physique, chimie, mécanique, résistance des matériaux, matériaux et bien d'autres domaines.</p>
+    </div>
+
+    <div class="lib-toolbar">
+      <div class="field lib-search">
+        <label for="lib-recherche">Rechercher un livre</label>
+        <input type="search" id="lib-recherche" placeholder="Titre, auteur ou mot-clé…" autocomplete="off">
+      </div>
+      <div class="field lib-level">
+        <label for="lib-niveau">Niveau</label>
+        <select id="lib-niveau">
+          <option value="tous">Tous les niveaux</option>
+          <option value="L1">Licence 1</option>
+          <option value="L2">Licence 2</option>
+          <option value="L3">Licence 3</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="lib-chips" id="lib-domaines" role="group" aria-label="Filtrer par domaine"></div>
+
+    <div class="lib-count" id="lib-compteur" aria-live="polite"></div>
+    <div class="lib-grid" id="lib-grille"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Fast-Study</h4>
+        <p style="color:var(--foam-100); font-size:0.9rem;">Portail numérique non-officiel de la vie étudiante, réalisé pour la communauté ENSTMO.</p>
+        <a class="official-link" href="https://enstmo-ueb.cm/" target="_blank" rel="noopener noreferrer" style="margin-top:14px;">
+          <span class="icon">🔗</span>
+          <span>Site officiel de l'ENSTMO — enstmo-ueb.cm</span>
+        </a>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="etudiant.html">Espace étudiant</a></li>
+          <li><a href="actualites.html">Actualités</a></li>
+        
+          <li><a href="bibliotheque.html">Bibliothèque</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact de l'école</h4>
+        <ul>
+          <li>ENSTMO — Université d'Ebolowa</li>
+          <li>BP 118, Ebolowa</li>
+          <li>Kribi, Cameroun</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="dev-badge">
+        <button type="button" id="dev-info-btn" class="dev-info-btn" aria-haspopup="true" aria-expanded="false">👨‍💻 Développeur</button>
+        <div class="dev-info-popup" id="dev-info-popup" role="dialog" aria-label="Informations sur le développeur">
+          <strong>Ayi Etienne Gauthier</strong>
+          <span class="role">Développeur de ce site</span>
+          <a href="mailto:Ayietiennegauthier2002@gmail.com">Ayietiennegauthier2002@gmail.com</a>
+          <a href="tel:+237672074014">+237 672 074 014</a>
+        </div>
+      </div>
+      <span>© 2026 Fast-Study — Portail étudiant</span>
+      <span><a href="index.html" style="color:var(--teal-400);">Retour à l'accueil</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/bibliotheque-data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/bibliotheque.js"></script>
+</body>
+</html>

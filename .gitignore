@@ -1,0 +1,12 @@
+# Les fichiers Excel contiennent les noms et notes en clair : ils ne doivent JAMAIS être publiés.
+*.xlsx
+*.xls
+*.csv
+notes-sources/*
+!notes-sources/LISEZ-MOI.txt
+# Divers
+__pycache__/
+*.pyc
+venv/
+.DS_Store
+Thumbs.db

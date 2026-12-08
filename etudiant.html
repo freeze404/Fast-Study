@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Espace étudiant — Fast-Study</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a href="index.html" class="brand">
+      <div data-animate="slideUp" style="width: 65px;height: 65px;border-radius: 50px;background-image: url('./img/Logo.png');background-position: center 0px;background-size: 90px 90px;margin-top: -10px;"></div>
+      <span>Fast-Study<span class="sub">École Nationale Supérieure des Sciences Techniques Maritimes et Océaniques</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu">Menu</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="etudiant.html" class="current">Espace étudiant</a></li>
+      <li><a href="actualites.html">Actualités</a></li>
+      <li><a href="cours-en-ligne.html">Cours en ligne</a></li>
+      <li><a href="bibliotheque.html">Bibliothèque</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="section" style="padding-top:48px;">
+  <div class="wrap">
+    <div class="page-split">
+    <div class="page-main">
+    <div class="section-head">
+      <span class="kicker">Espace étudiant</span>
+      <h2>Consulter mon dossier académique</h2>
+      <p>Saisissez votre matricule, choisissez votre niveau et votre semestre pour afficher votre nom, vos notes par unité d'enseignement et vos décisions de jury.</p>
+    </div>
+
+    <div class="portal-box">
+      <div class="error-msg" id="matricule-error"></div>
+      <form id="form-matricule">
+        <div class="field">
+          <label for="matricule-input">Numéro de matricule</label>
+          <input type="text" id="matricule-input" placeholder="Ex. 25STMO022" autocomplete="off" autocapitalize="characters" required>
+          <p class="hint">Votre matricule figure sur votre carte d'étudiant et sur le PV (ex. 25STMO022).</p>
+        </div>
+        <div class="field">
+          <label for="niveau-select">Niveau</label>
+          <select id="niveau-select" required>
+            <option value="">-- Choisir un niveau --</option>
+            <option value="1">Niveau 1</option>
+            <option value="2">Niveau 2</option>
+            <option value="3">Niveau 3</option>
+            <option value="4">Niveau 4</option>
+            <option value="5">Niveau 5</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="semestre-select">Semestre</label>
+          <select id="semestre-select" required disabled>
+            <option value="">-- Choisissez d'abord un niveau --</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-dark">Valider ma requête</button>
+      </form>
+    </div>
+    </div>
+      <aside class="side-carousel" aria-label="Diaporama d'images de l'ENSTMO">
+        <div class="carousel-slides">
+          <img class="slide" src="img/img3.jpg" alt="ENSTMO — image 1" onerror="this.remove()">
+          <img class="slide" src="img/img2.jpg" alt="ENSTMO — image 2" onerror="this.remove()">
+          <img class="slide" src="img/img4.jpg" alt="ENSTMO — image 3" onerror="this.remove()">
+          <img class="slide" src="img/img1.jpg" alt="ENSTMO — image 4" onerror="this.remove()">
+        </div>
+        <div class="carousel-dots"></div>
+      </aside>
+    </div>
+
+    <div class="dossier" id="dossier" style="margin-top:40px;">
+      <div class="dossier-header">
+        <div>
+          <h2 id="dossier-nom">—</h2>
+          <span class="matricule-tag" id="dossier-meta">—</span>
+        </div>
+        <span class="rank-pill" id="dossier-rang">—</span>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="panel-notes">Notes</button>
+        <button class="tab-btn" data-tab="panel-pv">PV d'examen</button>
+        <button class="tab-btn" data-tab="panel-evolution">Évolution du rang</button>
+      </div>
+
+      <div class="tab-panel active" id="panel-notes"></div>
+      <div class="tab-panel" id="panel-pv"></div>
+      <div class="tab-panel" id="panel-evolution"></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Fast-Study</h4>
+        <p style="color:var(--foam-100); font-size:0.9rem;">Portail numérique non-officiel de la vie étudiante, réalisé pour la communauté ENSTMO.</p>
+        <a class="official-link" href="https://enstmo-ueb.cm/" target="_blank" rel="noopener noreferrer" style="margin-top:14px;">
+          <span class="icon">🔗</span>
+          <span>Site officiel de l'ENSTMO — enstmo-ueb.cm</span>
+        </a>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="cours-en-ligne.html">Cours en ligne</a></li>
+          <li><a href="actualites.html">Actualités</a></li>
+        
+          <li><a href="bibliotheque.html">Bibliothèque</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact de l'école</h4>
+        <ul>
+          <li>ENSTMO — Université d'Ebolowa</li>
+          <li>BP 118, Ebolowa</li>
+          <li>Kribi, Cameroun</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="dev-badge">
+        <button type="button" id="dev-info-btn" class="dev-info-btn" aria-haspopup="true" aria-expanded="false">👨‍💻 Développeur</button>
+        <div class="dev-info-popup" id="dev-info-popup" role="dialog" aria-label="Informations sur le développeur">
+          <strong>Ayi Etienne Gauthier</strong>
+          <span class="role">Développeur de ce site</span>
+          <a href="mailto:Ayietiennegauthier2002@gmail.com">Ayietiennegauthier2002@gmail.com</a>
+          <a href="tel:+237672074014">+237 672 074 014</a>
+        </div>
+      </div>
+      <span>© 2026 Fast-Study — Portail étudiant</span>
+      <span><a href="index.html" style="color:var(--teal-400);">Retour à l'accueil</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

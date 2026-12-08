@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fast-Study — Portail officiel de l'école</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a href="index.html" class="brand">
+      <div data-animate="slideUp" style="width: 65px;height: 65px;border-radius: 50px;background-image: url('./img/Logo.png');background-position: center 0px;background-size: 90px 90px;margin-top: -10px;"></div>
+      <span>Fast-Study<span class="sub">École Nationale Supérieure des Sciences Techniques Maritimes et Océaniques</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu">Menu</button>
+    <ul class="nav-links">
+      <li><a href="index.html" class="current">Accueil</a></li>
+      <li><a href="etudiant.html">Espace étudiant</a></li>
+      <li><a href="actualites.html">Actualités</a></li>
+      <li><a href="cours-en-ligne.html">Cours en ligne</a></li>
+      <li><a href="bibliotheque.html">Bibliothèque</a></li>
+    </ul>
+  </div>
+  <div class="ticker">
+    <div class="wrap">
+      <div class="ticker-track"><span>Chargement des actualités…</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-eyebrow">Portail officiel du campus</span>
+      <h1>La vie académique de l'ENSTMO, du quai jusqu'au diplôme.</h1>
+      <p class="lead">Consultez vos notes, suivez votre rang, retrouvez les actualités de l'administration et rejoignez vos cours en ligne — tout au même endroit.</p>
+      <div class="hero-actions">
+        <a href="etudiant.html" class="btn btn-primary">Consulter mes notes</a>
+        <a href="cours-en-ligne.html" class="btn btn-outline">Accéder à un cours en ligne</a>
+      </div>
+    </div>
+    <div class="hero-carousel" id="hero-carousel" aria-label="Diaporama d'images de l'ENSTMO">
+      <div class="carousel-fallback">
+        <svg viewBox="0 0 480 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration d'un navire au large, style ligne">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#0284C7"/>
+            <stop offset="100%" stop-color="#0369A1"/>
+          </linearGradient>
+        </defs>
+        <rect width="480" height="380" fill="url(#sky)" rx="12"/>
+        <circle cx="380" cy="80" r="34" fill="#F97316" opacity="0.85"/>
+        <path d="M0 230 L480 230" stroke="#7DD3FC" stroke-width="1"/>
+        <path d="M120 230 L140 150 L165 150 L175 200 L230 200 L240 150 L255 150 L265 230 Z" fill="#F0F9FF" opacity="0.95"/>
+        <rect x="150" y="120" width="6" height="35" fill="#F0F9FF"/>
+        <g class="hero-waves">
+          <path d="M60 250 C130 235 160 260 240 250 C320 240 350 262 420 250" stroke="#BAE6FD" stroke-width="3" fill="none"/>
+          <path d="M40 275 C120 258 170 285 250 273 C330 261 370 286 440 273" stroke="#38BDF8" stroke-width="3" fill="none"/>
+          <path d="M20 300 C110 282 180 308 260 296 C340 284 390 310 460 296" stroke="#0284C7" stroke-width="4" fill="none"/>
+        </g>
+      </svg>
+      </div>
+      <div class="carousel-slides">
+        <img class="slide" src="img/img1.jpg" alt="ENSTMO — image 1" onerror="this.remove()">
+        <img class="slide" src="img/img2.jpg" alt="ENSTMO — image 2" onerror="this.remove()">
+        <img class="slide" src="img/img3.jpg" alt="ENSTMO — image 3" onerror="this.remove()">
+        <img class="slide" src="img/img4.jpg" alt="ENSTMO — image 4" onerror="this.remove()">
+        <img class="slide" src="img/img5.jpg" alt="ENSTMO — image 5" onerror="this.remove()">
+        <img class="slide" src="img/img6.jpg" alt="ENSTMO — image 6" onerror="this.remove()">
+      </div>
+      <div class="carousel-dots" id="carousel-dots"></div>
+    </div>
+  </div>
+
+  <svg class="horizon" viewBox="0 0 1440 90" preserveAspectRatio="none">
+    <path d="M0,64 C240,20 480,88 720,56 C960,24 1200,80 1440,40 L1440,90 L0,90 Z" fill="#F0F9FF"/>
+  </svg>
+</section>
+
+<div class="wrap">
+  <div class="quick-access">
+
+    <a class="access-card" href="etudiant.html">
+      <span class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5-9 5-9-5z"/><path d="M7 11.5V16c0 1.2 2.2 2.5 5 2.5s5-1.3 5-2.5v-4.5"/></svg>
+      </span>
+      <h3>Espace étudiant</h3>
+      <p>Notes de contrôle continu, session normale, PV d'examens et évolution de votre rang — avec votre matricule.</p>
+      <span class="go">Ouvrir mon dossier →</span>
+    </a>
+
+    <a class="access-card" href="cours-en-ligne.html">
+      <span class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="13" height="14" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg>
+      </span>
+      <h3>Cours en ligne</h3>
+      <p>Rejoignez une séance dispensée par un enseignant grâce au code d'accès qui vous a été communiqué.</p>
+      <span class="go">Entrer un code d'accès →</span>
+    </a>
+
+    <a class="access-card" href="actualites.html">
+      <span class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13v14H6a2 2 0 0 1-2-2V5z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M8 9h6M8 13h6"/></svg>
+      </span>
+      <h3>Actualités du campus</h3>
+      <p>Annonces de la scolarité, résultats, stages, événements et informations administratives.</p>
+      <span class="go">Voir toutes les actualités →</span>
+    </a>
+  </div>
+</div>
+
+<section class="section stats-band">
+  <div class="wrap">
+    <div class="stat-row">
+      <div class="stat"><span class="num">10</span><div class="label">filières d'ingénierie maritime</div></div>
+      <div class="stat"><span class="num">2500+</span><div class="label">étudiants inscrits</div></div>
+      <div class="stat"><span class="num">18</span><div class="label">semestres de données archivées</div></div>
+      <div class="stat"><span class="num">24/7</span><div class="label">accès au portail étudiant</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">À la une</span>
+      <h2>Dernières actualités du campus</h2>
+    </div>
+    <div class="news-grid" id="home-news-grid">
+      
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Fast-Study</h4>
+        <p style="color:var(--foam-100); font-size:0.9rem;">Portail numérique non-officiel de la vie étudiante, réalisé pour la communauté ENSTMO.</p>
+        <a class="official-link" href="https://enstmo-ueb.cm/" target="_blank" rel="noopener noreferrer" style="margin-top:14px;">
+          <span class="icon">🔗</span>
+          <span>Site officiel de l'ENSTMO — enstmo-ueb.cm</span>
+        </a>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="etudiant.html">Espace étudiant</a></li>
+          <li><a href="cours-en-ligne.html">Cours en ligne</a></li>
+          <li><a href="actualites.html">Actualités</a></li>
+        
+          <li><a href="bibliotheque.html">Bibliothèque</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact de l'école</h4>
+        <ul>
+          <li>ENSTMO — Université d'Ebolowa</li>
+          <li>BP 118, Ebolowa</li>
+          <li>Kribi, Cameroun</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="dev-badge">
+        <button type="button" id="dev-info-btn" class="dev-info-btn" aria-haspopup="true" aria-expanded="false">👨‍💻 Développeur</button>
+        <div class="dev-info-popup" id="dev-info-popup" role="dialog" aria-label="Informations sur le développeur">
+          <strong>Ayi Etienne Gauthier</strong>
+          <span class="role">Développeur de ce site</span>
+          <a href="mailto:Ayietiennegauthier2002@gmail.com">Ayietiennegauthier2002@gmail.com</a>
+          <a href="tel:+237672074014">+237 672 074 014</a>
+        </div>
+      </div>
+      <span>© 2026 Fast-Study — Portail étudiant</span>
+      <span>Site conçu pour la communauté étudiante</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const grid = document.getElementById("home-news-grid");
+    const couleurs = ["#0284C7", "#38BDF8", "#F97316"]; // couleur de secours si l'image est absente
+    grid.innerHTML = ENSTMO_DB.actualites.map((a, i) => `
+      <article class="news-card" onclick="window.location.href='${a.lien || "actualites.html"}'" style="cursor:pointer;">
+        <div class="thumb" role="img" aria-label="${a.titre}" style="background-color:${couleurs[i % 3]}; background-image:url('${a.image}');"></div>
+        <div class="body">
+          <span class="date">${new Date(a.date).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })} — ${a.categorie}</span>
+          <h4>${a.titre}</h4>
+          <p>${a.extrait}</p>
+        </div>
+      </article>`).join("");
+  });
+</script>
+</body>
+</html>
