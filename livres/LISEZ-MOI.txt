@@ -1,0 +1,25 @@
+BIBLIOTHÈQUE — où déposer les livres
+=====================================
+
+Déposez vos fichiers PDF dans le dossier du domaine correspondant :
+
+  livres/physique/        livres/chimie/          livres/meca-point/
+  livres/meca-solide/     livres/rdm/             livres/materiaux/
+  livres/mathematiques/   livres/thermodynamique/ livres/electricite/
+  livres/informatique/
+
+Puis déclarez le livre dans  js/bibliotheque-data.js  (un bloc par livre,
+un modèle est donné en haut du fichier). Exemple :
+
+  {
+    titre: "Résistance des matériaux — cours et exercices",
+    auteur: "Nom de l'auteur",
+    domaine: "rdm", niveau: "L2", langue: "Français",
+    resume: "Cours complet avec exercices corrigés.",
+    fichier: "livres/rdm/resistance-des-materiaux.pdf"
+  },
+
+Conseils :
+- Nommez les fichiers sans espace ni accent (ex. thermochimie-cours.pdf).
+- Ne publiez que des livres libres de droits, autorisés par leur auteur,
+  ou vos propres cours.
