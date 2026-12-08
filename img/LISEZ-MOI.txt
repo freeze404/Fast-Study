@@ -1,0 +1,9 @@
+Placez ici vos images du diaporama de la page d'accueil :
+img1.png, img2.png, img3.png, img4.png, img5.png, img6.png
+
+- Gardez exactement ces noms (les images actuelles sont des exemples à remplacer).
+- Format conseillé : paysage (ex. 1000 x 800 px ou plus), poids raisonnable (< 500 Ko chacune).
+- Si une image manque, elle est simplement ignorée ; s'il n'y en a aucune, l'illustration par défaut s'affiche.
+
+Image de fond de la page d'accueil (moitié haute de l'écran) :
+- fond-accueil.jpg  → remplacez-la par votre image (paysage, 1600 x 900 px conseillé, < 300 Ko).
